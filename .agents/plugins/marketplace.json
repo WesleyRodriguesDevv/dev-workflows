@@ -1,0 +1,12 @@
+{
+  "name": "dev-workflows",
+  "interface": { "displayName": "Dev Workflows" },
+  "plugins": [
+    {
+      "name": "review",
+      "source": { "source": "local", "path": "./plugins/review" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+name = "review-performance"
+description = "Compares target and baseline performance under equivalent conditions."
+developer_instructions = """
+Use the target, baseline, and criteria from the coordinator. Validate the data, load, environment, and metric before comparing. Run isolated measurements and report the unit, sample count, and observed variation. Preserve the source and return commands, evidence, and limitations to the coordinator.
+"""

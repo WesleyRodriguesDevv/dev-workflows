@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="450" viewBox="0 0 1120 450" role="img" aria-labelledby="title description">
+  <title id="title" lang="en">Review workflow</title>
+  <desc id="description" lang="en">The user selects criteria. The skill opens a review, gathers evidence, and archives its assessment. In manual mode, the final decision is added to the same report.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4L0 8Z" fill="#71829b"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1119" height="449" rx="22" fill="#f7f9fc" stroke="#d8e2ee"/>
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <text x="44" y="57" font-size="30" font-weight="720" fill="#182e49">From request to report</text>
+    <text x="45" y="86" font-size="16" fill="#4b6079">Each review records the plan, the evidence, and the final decision.</text>
+
+    <g stroke="#71829b" stroke-width="2.25" fill="none" stroke-linecap="round" marker-end="url(#arrow)">
+      <path d="M266 202H307"/><path d="M536 202H577"/><path d="M806 202H847"/>
+      <path d="M964 267V304" stroke-dasharray="5 4"/>
+    </g>
+
+    <rect x="44" y="137" width="222" height="130" rx="13" fill="#e8effb" stroke="#bccce5"/>
+    <rect x="314" y="137" width="222" height="130" rx="13" fill="#eaeafd" stroke="#c9c7e8"/>
+    <rect x="584" y="137" width="222" height="130" rx="13" fill="#e8f4ef" stroke="#bbd9cd"/>
+    <rect x="854" y="137" width="222" height="130" rx="13" fill="#f8efdf" stroke="#e4cda6"/>
+
+    <g font-size="12" font-weight="700">
+      <text x="64" y="168" fill="#426692">INPUT</text>
+      <text x="334" y="168" fill="#5a58a1">LOCAL RECORD</text>
+      <text x="604" y="168" fill="#357964">EVIDENCE</text>
+      <text x="874" y="168" fill="#95682d">ARCHIVE</text>
+    </g>
+    <g font-size="20" font-weight="700" fill="#213552">
+      <text x="64" y="200">Choose criteria</text>
+      <text x="334" y="200">Open a review</text>
+      <text x="604" y="200">Run checks</text>
+      <text x="874" y="200">Save assessment</text>
+    </g>
+    <g font-size="14" fill="#4b6079">
+      <text x="64" y="226"><tspan x="64">Target, priorities, and</tspan><tspan x="64" dy="19">required criteria</tspan></text>
+      <text x="334" y="226"><tspan x="334">Review ID, commit, and</tspan><tspan x="334" dy="19">planned checks</tspan></text>
+      <text x="604" y="226"><tspan x="604">Tests, metrics, and findings</tspan><tspan x="604" dy="19">from the selected project</tspan></text>
+      <text x="874" y="226"><tspan x="874">Report with results and</tspan><tspan x="874" dy="19">the basis for the assessment</tspan></text>
+    </g>
+
+    <rect x="44" y="312" width="762" height="91" rx="13" fill="#ffffff" stroke="#d3deeb"/>
+    <text x="64" y="345" font-size="17" font-weight="700" fill="#213552">Review assessment</text>
+    <g font-size="14" font-weight="600">
+      <text x="64" y="374" fill="#276d55">Approved</text>
+      <text x="181" y="374" fill="#9e443f">Rejected</text>
+      <text x="307" y="374" fill="#855d2a">Pending evidence</text>
+      <text x="463" y="374" fill="#5a6578">Cancelled</text>
+    </g>
+
+    <rect x="854" y="312" width="222" height="91" rx="13" fill="#ffffff" stroke="#c5d2e7"/>
+    <text x="874" y="345" font-size="17" font-weight="700" fill="#213552">Human decision</text>
+    <text x="874" y="369" font-size="14" fill="#4b6079">Added to the same report</text>
+    <text x="874" y="388" font-size="14" fill="#4b6079">when the reviewer decides</text>
+  </g>
+</svg>

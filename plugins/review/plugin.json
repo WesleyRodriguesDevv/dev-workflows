@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "review",
+  "version": "0.1.0",
+  "description": "Review code changes with user-selected checks, evidence, and a local archive.",
+  "author": { "name": "Dev Workflows" },
+  "repository": "https://github.com/WesleyRodriguesDevv/dev-workflows",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Review",
+        "shortDescription": "Review tests, coverage, performance, and code quality with archived results."
+      }
+    }
+  }
+}

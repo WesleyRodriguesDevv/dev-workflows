@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="450" viewBox="0 0 1120 450" role="img" aria-labelledby="title description">
+  <title id="title" lang="en">Dev Workflows architecture</title>
+  <desc id="description" lang="en">The Git catalog distributes the plugin. Codex CLI loads the review skill in the selected project. The skill delegates checks and saves a report to the local archive.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4L0 8Z" fill="#71829b"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1119" height="449" rx="22" fill="#f7f9fc" stroke="#d8e2ee"/>
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <text x="44" y="57" font-size="30" font-weight="720" fill="#182e49">From catalog to project</text>
+    <text x="45" y="86" font-size="16" fill="#4b6079">Register the catalog once, then open Codex CLI in the project you want to review.</text>
+    <rect x="323" y="117" width="751" height="286" rx="16" fill="#ffffff" stroke="#b7c7d9" stroke-dasharray="6 5"/>
+    <text x="348" y="146" font-size="14" font-weight="700" fill="#426082">PROJECT OPEN IN CODEX</text>
+
+    <g fill="none" stroke="#71829b" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+      <path d="M273 245H351"/>
+      <path d="M533 245H569"/>
+      <path d="M774 245H799V204H824"/>
+      <path d="M774 245H799V326H824"/>
+    </g>
+
+    <rect x="44" y="196" width="229" height="98" rx="12" fill="#e8effb" stroke="#bccce5"/>
+    <g fill="none" stroke="#426692" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M64 225h12l4 4h16v18H64z"/>
+      <path d="M70 235h19m-19 6h13"/>
+    </g>
+    <text x="110" y="232" font-size="19" font-weight="700" fill="#1e3b60">Git catalog</text>
+    <text x="110" y="255" font-size="14" fill="#4b6079">dev-workflows</text>
+    <text x="110" y="274" font-size="14" fill="#4b6079">Distributes Review</text>
+
+    <rect x="356" y="196" width="177" height="98" rx="12" fill="#eaf1fc" stroke="#c5d2e7"/>
+    <g fill="none" stroke="#456c9d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="373" y="218" width="28" height="22" rx="3"/>
+      <path d="M379 225l4 4-4 4m7 0h8"/>
+    </g>
+    <text x="409" y="234" font-size="19" font-weight="700" fill="#1e3b60">Codex CLI</text>
+    <text x="374" y="263" font-size="14" fill="#4b6079">Loads the plugin</text>
+
+    <rect x="574" y="196" width="200" height="98" rx="12" fill="#eaeafd" stroke="#c9c7e8"/>
+    <g fill="none" stroke="#5a58a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="591" y="217" width="16" height="23" rx="3"/>
+      <path d="M595 223h8m-8 5h8m-8 5h6"/>
+    </g>
+    <text x="617" y="234" font-size="19" font-weight="700" fill="#373466">Review skill</text>
+    <text x="591" y="263" font-size="14" fill="#554f7b">Coordinates the review plan</text>
+
+    <rect x="829" y="159" width="211" height="90" rx="12" fill="#e8f4ef" stroke="#bbd9cd"/>
+    <g fill="none" stroke="#357964" stroke-width="2" stroke-linecap="round">
+      <circle cx="851" cy="185" r="4"/><circle cx="864" cy="191" r="4"/>
+      <path d="M844 199c1-7 12-7 14 0m1 3c2-6 11-6 13 0"/>
+    </g>
+    <text x="880" y="193" font-size="19" font-weight="700" fill="#265c4c">Specialists</text>
+    <text x="847" y="222" font-size="13" fill="#3c665b">Tests · performance · quality</text>
+
+    <rect x="829" y="281" width="211" height="90" rx="12" fill="#f8efdf" stroke="#e4cda6"/>
+    <g fill="none" stroke="#95682d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M846 303h25v7h-25zm2 7v15h21v-15m-15 5h8"/>
+    </g>
+    <text x="880" y="315" font-size="19" font-weight="700" fill="#67491f">Local archive</text>
+    <text x="847" y="344" font-size="14" fill="#745c37">One report per review</text>
+  </g>
+</svg>

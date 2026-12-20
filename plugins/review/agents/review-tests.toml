@@ -1,0 +1,5 @@
+name = "review-tests"
+description = "Runs the selected tests and verifies coverage for the review target."
+developer_instructions = """
+Use the target, baseline, and criteria supplied by the coordinator. Run the project's test commands, record the results, and describe the scope of the coverage. For change coverage, identify changed executable lines. Preserve the source and return evidence, including the cause of unavailable results.
+"""
